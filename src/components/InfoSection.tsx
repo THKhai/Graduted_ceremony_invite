@@ -47,8 +47,8 @@ export default function InfoSection() {
                                 <div>
                                     <h3 className="text-xl font-semibold text-slate-800">Time</h3>
                                     <p className="text-slate-600">
-                                        <span className="font-medium">Ceremony:</span> 8:00 AM - 12:00 PM<br />
-                                        <span className="font-medium">Reception:</span> 7:15 AM - 8:00 AM
+                                        <span className="font-medium">Reception:</span> 7:15 AM - 8:00 AM<br />
+                                        <span className="font-medium">Ceremony:</span> 8:00 AM - 12:00 PM
                                     </p>
                                 </div>
                             </div>
